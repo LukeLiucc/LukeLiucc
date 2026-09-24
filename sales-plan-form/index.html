@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>聯新體育｜年度銷售方案回填</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#17191d;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.5}.wrap{max-width:1080px;margin:auto;padding:0 18px}header{background:#111;color:#fff;padding:40px 0 30px}h1{margin:5px 0 8px;font-size:42px}.sub{color:#c9d0d8}.months{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}.m{background:#fff;border:1px solid #dce2e8;border-radius:14px;padding:14px;cursor:pointer;text-align:left}.m.active{border:2px solid #2456ff;background:#eef3ff}.m b{font-size:20px}.m span{display:block;font-size:12px;color:#6b7480;margin-top:5px}.card{background:#fff;border:1px solid #dde3ea;border-radius:18px;padding:20px;margin-bottom:18px}.guide{background:#f4f7fb;padding:12px;border-radius:10px;font-size:13px;margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}label{font-size:12px;font-weight:800;color:#4d5662;display:block;margin-bottom:5px}input,select,textarea{width:100%;padding:11px;border:1px solid #ccd4dd;border-radius:9px;font:inherit;background:white}textarea{min-height:76px}.checks{display:flex;flex-wrap:wrap;gap:7px}.check{background:#f4f6f8;border:1px solid #dde3e8;border-radius:999px;padding:6px 9px;font-size:12px}.check input{width:auto}.sec{margin:20px 0 10px;font-weight:900;border-top:1px solid #e3e7eb;padding-top:16px}.sec.first{border:0;padding-top:0;margin-top:0}.btn{border:0;border-radius:10px;padding:12px 16px;font-weight:800;cursor:pointer}.primary{background:#2456ff;color:#fff}.muted{background:#edf0f4}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.status{margin-top:10px;font-size:13px}.ok{color:#167553;font-weight:800}.err{color:#b42318;font-weight:800}details{margin:18px 0 40px}.admin{background:#fff;border:1px solid #dde3ea;border-radius:16px;padding:16px}summary{cursor:pointer;font-weight:900}.code{white-space:pre-wrap;background:#111;color:#e9eef5;border-radius:10px;padding:12px;font:12px ui-monospace,Consolas,monospace;overflow:auto}.row{display:flex;gap:8px}.row input{flex:1}a{color:#2456ff}@media(max-width:760px){.months{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.full{grid-column:auto}h1{font-size:34px}}</style></head><body>
+<header><div class="wrap"><div style="font-size:12px;color:#aeb7c2;letter-spacing:.1em">LANDSEED SPORTS · OPERATIONS INPUT</div><h1>年度銷售方案回填</h1><div class="sub">營運提供商品、價格、優惠、日期、名額與限制；行銷負責包裝與宣傳。</div></div></header>
+<main class="wrap"><div class="months" id="months"></div><div class="card"><div class="guide"><b id="guideTitle"></b><div id="guideText"></div></div>
+<form id="f" method="post" target="sink"><input type="hidden" name="月份" id="month"><input type="hidden" name="提交時間" id="ts">
+<div class="sec first">A. 商品與目的</div><div class="grid">
+<div><label>場館 *</label><input name="場館" required placeholder="南區青少年活動中心／公館運動館"></div><div><label>填寫人 *</label><input name="填寫人" required></div>
+<div class="full"><label>方案主軸 *</label><input name="方案主軸" id="theme" required></div>
+<div class="full"><label>主推商品</label><div class="checks" id="products"></div></div>
+<div><label>銷售目的</label><select name="銷售目的"><option>新客招募</option><option>舊客續報</option><option>提高滿班率</option><option>淡季人流</option><option>提高客單</option><option>開幕導流</option><option>會員續約</option></select></div>
+<div><label>狀態</label><select name="狀態"><option>草案</option><option>營運確認</option><option>行銷製作中</option><option>已上線</option></select></div></div>
+<div class="sec">B. 優惠方案</div><div class="grid">
+<div class="full"><label>優惠對象</label><div class="checks" id="audiences"></div></div>
+<div class="full"><label>優惠方式</label><div class="checks" id="promos"></div></div>
+<div><label>原價</label><input name="原價" placeholder="NT$"></div><div><label>優惠價／折扣</label><input name="優惠價/折扣" placeholder="例如 9折／NT$3,240"></div>
+<div><label>優惠開始</label><input type="date" name="優惠開始"></div><div><label>優惠結束</label><input type="date" name="優惠結束"></div>
+<div class="full"><label>多梯／團報／續報優惠</label><input name="多梯/團報/續報優惠" placeholder="例如 2梯95折、3梯9折"></div></div>
+<div class="sec">C. 實際執行與量能</div><div class="grid">
+<div><label>活動／課程開始</label><input type="date" name="活動/課程開始"></div><div><label>活動／課程結束</label><input type="date" name="活動/課程結束"></div>
+<div><label>名額／容量</label><input name="名額/容量"></div><div><label>最低開班人數</label><input name="最低開班人數"></div>
+<div><label>銷售目標</label><input name="銷售目標"></div><div><label>主打賣點</label><input name="主打賣點"></div>
+<div class="full"><label>營運限制</label><textarea name="營運限制"></textarea></div><div class="full"><label>備註</label><textarea name="備註"></textarea></div></div>
+<div class="actions"><button class="btn primary">送出方案</button><button type="button" class="btn muted" id="save">儲存草稿</button></div><div id="status" class="status"></div></form><iframe name="sink" style="display:none"></iframe></div>
+<details class="admin"><summary>管理員設定｜第一次接 Google Sheet 才需要</summary>
+<p>Google Sheet 已建立。只要部署一次 Apps Script Web App，貼入網址後，這個公開頁就會自動寫入 Sheet。</p>
+<p><a target="_blank" href="https://docs.google.com/spreadsheets/d/1HsN7OFv4fJR1NK5nuJuBdQpCx3QU-glpWy96IMuXijs/edit">開啟後端 Google Sheet</a></p>
+<div class="code">function doPost(e) {
+  const ss = SpreadsheetApp.openById('1HsN7OFv4fJR1NK5nuJuBdQpCx3QU-glpWy96IMuXijs');
+  const sh = ss.getSheetByName('方案資料');
+  const p = e.parameter;
+  const v = k => p[k] || '';
+  sh.appendRow([
+    v('提交時間'),v('場館'),v('月份'),v('方案主軸'),v('主推商品'),
+    v('銷售目的'),v('優惠對象'),v('優惠方式'),v('原價'),v('優惠價/折扣'),
+    v('優惠開始'),v('優惠結束'),v('活動/課程開始'),v('活動/課程結束'),
+    v('名額/容量'),v('最低開班人數'),v('多梯/團報/續報優惠'),v('銷售目標'),
+    v('主打賣點'),v('營運限制'),v('填寫人'),v('備註'),v('狀態')
+  ]);
+  return ContentService.createTextOutput('OK');
+}</div>
+<p>部署後把 <b>/exec</b> 網址貼到這裡：</p><div class="row"><input id="endpoint" placeholder="https://script.google.com/macros/s/.../exec"><button class="btn primary" id="setEndpoint" type="button">產生正式連結</button></div><div id="share" class="status"></div>
+</details></main><script>
+const data=[
+["1月","寒假／新年運動","寒令營、游泳、健身、球類","寒令營最後招生；多梯優惠；新年體驗價；會員方案","前一年11–12月"],
+["2月","寒假收尾／開學轉班","兒童課、游泳、球類","營隊轉常態班；續報價；新生體驗","1月中旬"],
+["3月","春季招生","健身、團課、游泳","新生體驗；舊生續報；女性方案","提前2–3週"],
+["4月","兒童節／暑期預熱","兒童課、游泳、夏令營","兒童體驗；暑期超早鳥；親子方案","提前8–10週"],
+["5月","母親節／暑期招生","夏令營、健身、團課","夏令營早鳥；女性／媽媽方案；親子同行","提前2–4週"],
+["6月","暑期最後招生","夏令營、游泳密集班","倒數優惠；團報；多梯優惠","5月起"],
+["7月","暑假旺季","夏令營、游泳、球類","多梯加購；續梯；營隊成果","4–6月完成主招生"],
+["8月","暑期後半／開學","夏令營、秋季期課","暑期尾梯；秋季班早鳥；營隊轉期課","提前3–5週"],
+["9月","開學／運動月","常態課、健身、游泳","新生體驗；舊生續報；會員招募","8月中下旬"],
+["10月","秋季／主題活動","團課、親子、健身","萬聖節體驗；團報；Q4預售","提前2–4週"],
+["11月","開幕／周年／寒令營開賣","寒令營、期課、會員","開幕優惠；寒令營超早鳥；體驗方案；雙11","提前4–8週"],
+["12月","寒令營主招生／新年預售","寒令營、1–2月課程、會員","寒令營早鳥；聖誕方案；新年預售；舊生續報","11月起"]];
+const P=["游泳課","健身課","團體課","球類課","兒童課","寒令營","夏令營","月票","季票","年票","單次入場","場租","其他"],A=["全體","新生","舊生","會員","親子","學生","女性","銀髮","指定年齡","其他"],O=["超早鳥","早鳥價","續報價","新生價","雙人同行","團報","多梯優惠","多堂優惠","體驗價","滿額贈","免費體驗","限時折扣","其他"];
+const q=s=>document.querySelector(s),params=new URLSearchParams(location.search);let ep=params.get("endpoint")||"",cur=10;
+function ck(id,n,a){q(id).innerHTML=a.map(x=>'<label class="check"><input type="checkbox" name="'+n+'" value="'+x+'">'+x+'</label>').join("")}ck("#products","主推商品",P);ck("#audiences","優惠對象",A);ck("#promos","優惠方式",O);
+function draw(){q("#months").innerHTML=data.map((x,i)=>'<button class="m '+(i===cur?'active':'')+'" data-i="'+i+'"><b>'+x[0]+'</b><span>'+x[1]+'</span></button>').join("");document.querySelectorAll(".m").forEach(b=>b.onclick=()=>sel(+b.dataset.i))}
+function sel(i){cur=i;draw();const x=data[i];q("#month").value=x[0];q("#theme").value=x[1];q("#guideTitle").textContent=x[0]+"｜"+x[1];q("#guideText").textContent="建議主推："+x[2]+"｜可做："+x[3]+"｜前置："+x[4];load()}
+function key(){return"sales-plan-"+data[cur][0]}function obj(){const f=new FormData(q("#f")),o={};for(const[k,v]of f){if(o[k])o[k]+="、"+v;else o[k]=v}return o}function save(show=true){localStorage.setItem(key(),JSON.stringify(obj()));if(show)q("#status").textContent="草稿已儲存"}
+function load(){const r=localStorage.getItem(key());if(!r)return;const d=JSON.parse(r);for(const[k,v]of Object.entries(d)){const es=[...document.querySelectorAll('[name="'+CSS.escape(k)+'"]')];if(!es.length)continue;if(es[0].type==="checkbox")es.forEach(e=>e.checked=v.split("、").includes(e.value));else es[0].value=v}}
+q("#save").onclick=()=>save(true);q("#f").addEventListener("input",()=>save(false));q("#f").onsubmit=e=>{if(!ep){e.preventDefault();q("#status").className="status err";q("#status").textContent="尚未設定 Google Sheet 接收網址";return}q("#ts").value=new Date().toLocaleString("zh-TW",{timeZone:"Asia/Taipei"});e.currentTarget.action=ep;q("#status").className="status ok";q("#status").textContent="已送出，請至 Google Sheet 確認。";setTimeout(()=>localStorage.removeItem(key()),500)}
+q("#setEndpoint").onclick=()=>{const v=q("#endpoint").value.trim();if(!v.includes("script.google.com/macros/s/"))return alert("請貼上 Apps Script /exec 網址");const u=new URL(location.href);u.searchParams.set("endpoint",v);q("#share").innerHTML="正式分享連結：<br>"+u.toString();navigator.clipboard?.writeText(u.toString())};if(ep){q("#endpoint").value=ep;q("#share").textContent="已連接 Google Sheet 接收端"}draw();sel(10);
+</script></body></html>
